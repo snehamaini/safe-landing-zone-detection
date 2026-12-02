@@ -1,0 +1,8 @@
+torch
+segmentation-models-pytorch
+kagglehub
+opencv-python
+numpy
+pandas
+scipy
+matplotlib
