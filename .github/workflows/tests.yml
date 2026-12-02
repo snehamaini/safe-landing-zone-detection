@@ -12,7 +12,7 @@ jobs:
           python-version: "3.11"
       - name: Install dependencies
         run: |
-          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
           pip install segmentation-models-pytorch opencv-python-headless numpy pandas scipy matplotlib pytest
       - name: Run tests
         run: pytest -q
