@@ -1,0 +1,9 @@
+# model weights and data are too big for github
+*.pt
+*.pth
+data/
+# python / jupyter junk
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
